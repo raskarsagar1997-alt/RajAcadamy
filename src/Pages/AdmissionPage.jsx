@@ -54,6 +54,8 @@ export default function AdmissionPage() {
     <div style={{ fontFamily: "'Segoe UI', sans-serif", color: "#1a1a2e" }}>
 
       {/* Hero */}
+
+      
       <section
   style={{
     backgroundImage: `

@@ -431,4 +431,6 @@ export default function DemoClassPage() {
       </div>
     </>
   );
+  
 }
+
